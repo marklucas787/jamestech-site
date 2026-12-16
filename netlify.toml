@@ -53,3 +53,14 @@
   from = "/blog/what-walks-out-the-door-when-your-best-employee-leaves.html"
   to = "/blog/your-team-spends-a-day-a-week-looking-for-things.html"
   status = 301
+
+# Old dark homepage removed 2026-12-16
+[[redirects]]
+  from = "/index-dark.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/index-dark"
+  to = "/"
+  status = 301
